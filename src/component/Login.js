@@ -12,6 +12,7 @@ export default function Login({ onLogin }) {
     } catch (error) {
       console.error(error);
     }
+
   };
 
   return (
